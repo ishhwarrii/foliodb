@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Database files generated at runtime
+*.fdb
+*.wal
+*.lock
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
