@@ -23,3 +23,11 @@ class CorruptDatabaseError(StorageError):
 
 class DatabaseLockedError(StorageError):
     """Another process (or handle) already has the database file open."""
+
+
+class BufferPoolError(FolioDBError):
+    """The buffer pool was misused (bad unpin, closed pool, ...)."""
+
+
+class BufferPoolFullError(BufferPoolError):
+    """Every frame is pinned, so no page can be evicted to make room."""
