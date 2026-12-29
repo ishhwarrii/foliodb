@@ -8,6 +8,7 @@ from .disk_manager import (
     INVALID_PAGE_ID,
     DiskManager,
 )
+from .slotted_page import SlottedPage
 
 __all__ = [
     "BufferPool",
@@ -17,4 +18,5 @@ __all__ = [
     "HEADER_PAGE_ID",
     "INVALID_PAGE_ID",
     "DiskManager",
+    "SlottedPage",
 ]

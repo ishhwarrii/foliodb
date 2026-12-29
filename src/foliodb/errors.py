@@ -31,3 +31,15 @@ class BufferPoolError(FolioDBError):
 
 class BufferPoolFullError(BufferPoolError):
     """Every frame is pinned, so no page can be evicted to make room."""
+
+
+class PageFullError(StorageError):
+    """The page has no room for this record; try another page."""
+
+
+class RecordTooLargeError(StorageError):
+    """The record can never fit in a single page of this size."""
+
+
+class InvalidSlotError(StorageError):
+    """A slot number is out of range, not an integer, or has been deleted."""
